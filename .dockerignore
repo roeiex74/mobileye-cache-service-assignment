@@ -1,0 +1,32 @@
+# Never copy local secrets or caches into the build context
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Tests and docs are not needed in the runtime image
+tests/
+conftest.py
+*.md
+!README.md
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Git
+.git/
+.gitignore
